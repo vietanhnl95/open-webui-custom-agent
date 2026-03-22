@@ -1,0 +1,67 @@
+{
+    "stream": true,
+    "model": "analytic-agent",
+    "messages": [
+        {
+            "role": "user",
+            "content": "hi"
+        }
+    ],
+    "params": {},
+    "tool_servers": [],
+    "features": {
+        "voice": false,
+        "image_generation": false,
+        "code_interpreter": false,
+        "web_search": false
+    },
+    "variables": {
+        "{{USER_NAME}}": "Viet Anh",
+        "{{USER_EMAIL}}": "vietanh.work@gmail.com",
+        "{{USER_LOCATION}}": "Unknown",
+        "{{CURRENT_DATETIME}}": "2026-03-22 13:23:50",
+        "{{CURRENT_DATE}}": "2026-03-22",
+        "{{CURRENT_TIME}}": "13:23:50",
+        "{{CURRENT_WEEKDAY}}": "Sunday",
+        "{{CURRENT_TIMEZONE}}": "Asia/Saigon",
+        "{{USER_LANGUAGE}}": "en-US"
+    },
+    "model_item": {
+        "id": "analytic-agent",
+        "object": "model",
+        "connection_type": "external",
+        "name": "analytic-agent",
+        "owned_by": "openai",
+        "openai": {
+            "id": "analytic-agent",
+            "object": "model",
+            "connection_type": "external"
+        },
+        "urlIdx": 1,
+        "actions": [],
+        "filters": [],
+        "tags": []
+    },
+    "session_id": "VBbXyeL1AEGWyJ8pAAAB",
+    "chat_id": "d5b05058-3cd3-46de-80df-4f004123bb54",
+    "id": "9499a768-ef7e-4a2d-9209-f5ebcf2d55df",
+    "parent_id": "e504c6aa-ff3b-4a86-929f-a7e6c2f3f682",
+    "parent_message": {
+        "id": "e504c6aa-ff3b-4a86-929f-a7e6c2f3f682",
+        "parentId": null,
+        "childrenIds": [
+            "9499a768-ef7e-4a2d-9209-f5ebcf2d55df"
+        ],
+        "role": "user",
+        "content": "hi",
+        "timestamp": 1774160629,
+        "models": [
+            "analytic-agent"
+        ]
+    },
+    "background_tasks": {
+        "title_generation": true,
+        "tags_generation": true,
+        "follow_up_generation": true
+    }
+}
